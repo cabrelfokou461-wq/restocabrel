@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cab's Food Bio - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🍽️ Cab's Food Bio</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#reservation">Réservation</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil" class="hero">
+        <h2>Bienvenue chez Cab's Food bio</h2>
+        <p>Cuisine camerounaise authentique, faite avec amour.</p>
+        <a href="#menu" class="btn">Voir le Menu</a>
+    </section>
+
+    <section id="menu">
+        <h2>Notre Menu</h2>
+        <div class="filtres">
+            <button onclick="filtrer('tout')">Tout</button>
+            <button onclick="filtrer('plat')">Plats</button>
+            <button onclick="filtrer('boisson')">Boissons</button>
+        </div>
+
+        <div class="plats">
+            <div class="carte plat">
+                <img src="image/jpg2.webp" alt="Ndolé">
+                <h3>Ndolé</h3>
+                <p>Feuilles de ndolé, arachide, viande, crevettes.</p>
+                <span class="prix">3 000 FCFA</span>
+            </div>
+            <div class="carte plat">
+                <img src="image/poulet-dg.webp" alt="Poulet DG">
+                <h3>Poulet DG</h3>
+                <p>Poulet braisé, plantain, légumes, sauce tomate.</p>
+                <span class="prix">5 000 FCFA</span>
+            </div>
+            <div class="carte plat">
+                <img src="image/poisson.jpg.png" alt="Poisson Braise">
+                <h3>Poisson Braisé</h3>
+                <p>Capitaine braisé, piment, oignons, alloco.</p>
+                <span class="prix">2 500 FCFA</span>
+            </div>
+            <div class="carte boisson">
+                <img src="image/bissap.jpg.png" alt="Jus de Bissap">
+                <h3>Jus de Bissap</h3>
+                <p>Jus naturel d'hibiscus, bien frais.</p>
+                <span class="prix">1 000 FCFA</span>
+            </div>
+            <div class="carte boisson">
+                <img src="image/1.png" alt="Jus de Bissap">
+                <h3>Jus de Gingembre</h3>
+                <p>Gingembre frais, citron, sucre.</p> 
+                <span class="prix">1 000 FCFA</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <h2>Réserver une Table</h2>
+        <form onsubmit="reserver(event)">
+            <input type="text" id="nom" placeholder="Ton nom" required>
+            <input type="date" id="date" required>
+            <input type="number" id="personnes" placeholder="Nombre de personnes" min="1" max="10" required>
+            <button type="submit">Réserver</button>
+        </form>
+        <p id="confirmation"></p>
+    </section>
+
+    <footer id="contact">
+        <p>📍 Deïdo, Douala - Cameroun</p>
+        <p>📞 +237 653661783 | 🕐 Ouvert 10h - 22h</p>
+        <p>© 2026 Cab's Food Bio </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

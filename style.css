@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #fff8f0;
+    color: #333;
+}
+
+header {
+    background: #8b2500;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background: #ff6b35;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: white;
+    color: #8b2500;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+section { padding: 40px 20px; max-width: 900px; margin: auto; }
+h2 { text-align: center; color: #8b2500; }
+
+.plats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.carte {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.prix { color: #ff6b35; font-weight: bold; font-size: 18px; }
+
+.filtres { text-align: center; margin-bottom: 20px; }
+.filtres button {
+    padding: 8px 18px;
+    margin: 5px;
+    border: none;
+    background: #8b2500;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, form button {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background: #8b2500;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+    background: #2c2c2c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    }
+    .carte img{
+        width: 180px;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+        margin-left: 0 auto 12px auto;
+    }
+    .plats {
+        max-width: 1100px;
+        margin: auto;
+    }
+    .carte {
+        text-align: center;
+    }
+    header img {
+        width: 70px;
+        height: 70px;
+        object-fit: cover;
+        border-radius: 50%;
+    }
+    @media (max-width:600px) {
+        .plats {
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            padding: 10px;
+        }
+        .carte img {
+            width: 130px;
+            height: 130px;
+        }
+        header h1 {
+            font-size: 24px;
+        }
+        nav a {
+            margin: 0 8px;
+            font-size: 14px;
+        }
+    }
